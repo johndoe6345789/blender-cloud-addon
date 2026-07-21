@@ -1,7 +1,7 @@
 -r requirements.txt
 
 # Primary requirements
-pytest==3.0.3
+pytest==9.0.3
 
 # Secondary requirements
 py==1.11.0
